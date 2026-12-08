@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { articles } from "../data/articles";
-import { getTheme, themes } from "../data/themes";
+import { articles } from "../../data/articles";
+import { getTheme, themes } from "../../data/themes";
 
 const categories = ["All", ...new Set(articles.map((article) => article.category))];
 

@@ -69,15 +69,15 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="mailto:oduor@adalytix-marketing.com" className="flex items-center gap-2 hover:text-white transition-colors group break-all">
+                <a href="mailto:info@vectalogix.com" className="flex items-center gap-2 hover:text-white transition-colors group break-all">
                   <FiMail className="text-blue-200 group-hover:text-white shrink-0" />
-                  <span>oduor@adalytix-marketing.com</span>
+                  <span>info@vectalogix.com</span>
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* 6. CTA Area */}
+          {/* 6. CTA Area
           <div className="lg:col-span-1">
             <h3 className="text-white font-semibold mb-4">Have a project?</h3>
             <p className="text-sm mb-6 leading-relaxed text-blue-100">
@@ -89,7 +89,7 @@ const Footer = () => {
             >
               Let's build together
             </Link>
-          </div>
+          </div> */}
 
         </div>
 

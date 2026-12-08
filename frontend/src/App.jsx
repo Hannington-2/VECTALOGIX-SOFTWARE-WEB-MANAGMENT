@@ -4,12 +4,12 @@ import './App.css';
 import { Route, Routes, Navigate } from 'react-router-dom';
 
 // pages
-import Home from './pages/Home.jsx';
-import About from './pages/About.jsx';
-import Services from './pages/Services.jsx';
-import Knowledge from './pages/Knowledge.jsx'; 
-import Contact from './pages/Contact.jsx';
-import ArticleDetail from "./pages/ArticleDetail"; // <--- No curly braces here
+import Home from './pages/webpages/Home.jsx';
+import About from './pages/webpages/About.jsx';
+import Services from './pages/webpages/Services.jsx';
+import Knowledge from './pages/webpages/Knowledge.jsx';
+import Contact from './pages/webpages/Contact.jsx';
+import ArticleDetail from './pages/webpages/ArticleDetail.jsx';
 
 const App = () => (
   <div className="flex flex-col min-h-screen">

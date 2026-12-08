@@ -1,8 +1,8 @@
 import React from "react";
 import { Link, useParams } from "react-router-dom";
 import { FiArrowLeft, FiClock, FiCalendar, FiArrowUpRight } from "react-icons/fi";
-import { articles } from "../data/articles";
-import { getTheme } from "../data/themes";
+import { articles } from "../../data/articles";
+import { getTheme } from "../../data/themes";
 
 const ArticleDetail = () => {
   const { slug } = useParams();
