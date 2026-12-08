@@ -1,5 +1,5 @@
-import Nav from './components/UI/navigation/Nav.jsx';
-import Footer from './components/UI/navigation/Footer.jsx';
+import Nav from './components/UI/navigation/nav.jsx';
+import Footer from './components/UI/navigation/footer.jsx';
 import './App.css';
 import { Route, Routes, Navigate } from 'react-router-dom';
 
