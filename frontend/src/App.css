@@ -9,7 +9,7 @@
   align-items: center;
   padding: 88px 0;
   color: #fff;
-  background: linear-gradient(120deg, #101d3c, #174b91);
+  background: linear-gradient(120deg, #101e35, #1677e8);
 }
 
 .hero-content {
@@ -19,7 +19,7 @@
 
 .eyebrow {
   margin: 0 0 12px;
-  color: #3478ef;
+  color: #1677e8;
   font-size: 0.8rem;
   font-weight: 750;
   letter-spacing: 0.12em;
@@ -27,7 +27,7 @@
 }
 
 .hero-section .eyebrow {
-  color: #a9c7ff;
+  color: #8cdaf5;
 }
 
 .hero-section h1 {
@@ -41,7 +41,7 @@
 .hero-description {
   max-width: 590px;
   margin: 24px 0 32px;
-  color: #d7e4f8;
+  color: #e8f4fc;
   font-size: 1.1rem;
 }
 
@@ -53,7 +53,7 @@
   padding: 11px 20px;
   border-radius: 6px;
   color: #fff;
-  background: #2563eb;
+  background: #1677e8;
   font-weight: 700;
   text-decoration: none;
   transition: background-color 160ms ease, transform 160ms ease;
@@ -61,7 +61,7 @@
 
 .primary-button:hover {
   transform: translateY(-1px);
-  background: #174fc6;
+  background: #1263c1;
 }
 
 .content-section {
@@ -79,12 +79,12 @@
 .section-description {
   max-width: 680px;
   margin: 18px 0 0;
-  color: #596579;
+  color: #4b5b72;
   font-size: 1.05rem;
 }
 
 .section-tinted {
-  background: #f4f7fc;
+  background: #f4f7fb;
 }
 
 .service-grid {
@@ -96,7 +96,7 @@
 
 .service-card {
   padding: 26px;
-  border: 1px solid #e3e9f2;
+  border: 1px solid #d8e1eb;
   border-radius: 10px;
   background: #fff;
 }
@@ -108,13 +108,13 @@
 
 .service-card p {
   margin: 0;
-  color: #596579;
+  color: #4b5b72;
 }
 
 .text-link {
   display: inline-block;
   margin-top: 22px;
-  color: #155eef;
+  color: #1677e8;
   font-weight: 700;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
@@ -122,22 +122,22 @@
 
 .contact-section {
   color: #fff;
-  background: #101d3c;
+  background: #101e35;
 }
 
 .contact-section .eyebrow {
-  color: #a9c7ff;
+  color: #8cdaf5;
 }
 
 .contact-section .section-description {
   margin-bottom: 26px;
-  color: #d7e4f8;
+  color: #e8f4fc;
 }
 
 .site-footer {
   padding: 20px 0;
-  color: #d7e4f8;
-  background: #0b1429;
+  color: #e8f4fc;
+  background: #0a1528;
 }
 
 .site-footer .page-content {

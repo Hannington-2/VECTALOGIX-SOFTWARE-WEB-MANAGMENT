@@ -40,18 +40,10 @@ const Nav = () => {
             aria-label="vectalogix home"
           >
             <img
-              src="/images/vectalogix-icon.svg"
+              src="/images/vectalogix-option-b-orbit.svg"
               alt="Vectalogix Logo"
-              className="h-10 w-auto transition-transform duration-300 group-hover:scale-110"
+              className="h-10 w-auto max-w-[190px] transition-transform duration-300 group-hover:scale-[1.03]"
             />
-            <span className="flex flex-col">
-              <span className="text-xl font-extrabold tracking-tight text-gray-900 leading-none group-hover:text-blue-600 transition-colors">
-                VECTALOGIX
-              </span>
-              <span className="text-[10px] font-bold tracking-[0.2em] text-blue-600 mt-1">
-                SOFTWARE
-              </span>
-            </span>
           </NavLink>
 
           {/* Desktop Links (Hover effects restored here) */}

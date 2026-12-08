@@ -1,12 +1,10 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 // Importing icons for the contact info
 import { FiPhone, FiMail } from 'react-icons/fi'; 
 
 const Footer = () => {
   return (
-    // Your Brand Blue Background
-    <footer className="bg-blue-600 text-blue-100 py-16">
+    <footer className="bg-slate-900 text-slate-100 py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Section - Changed to 6 columns to fit the new contact area */}
@@ -14,14 +12,12 @@ const Footer = () => {
           
           {/* 1. Logo Area */}
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-2 group">
+            <Link to="/" className="inline-flex items-center rounded-lg bg-white p-2 group">
               <img
-                src="/images/vectalogix-icon.svg"
+                src="/images/vectalogix-option-b-orbit.svg"
                 alt="Vectalogix Logo"
-                className="h-8 w-auto brightness-0 invert"
-                onError={(e) => { e.target.style.display = 'none'; }}
+                className="h-9 w-auto"
               />
-              <span className="text-white text-xl font-bold tracking-tight">VECTALOGIX</span>
             </Link>
           </div>
 
@@ -64,13 +60,13 @@ const Footer = () => {
             <ul className="space-y-4 text-sm">
               <li>
                 <a href="tel:+254742091562" className="flex items-center gap-2 hover:text-white transition-colors group">
-                  <FiPhone className="text-blue-200 group-hover:text-white" />
+                  <FiPhone className="text-cyan-200 group-hover:text-white" />
                   <span>0742 091 562</span>
                 </a>
               </li>
               <li>
                 <a href="mailto:info@vectalogix.com" className="flex items-center gap-2 hover:text-white transition-colors group break-all">
-                  <FiMail className="text-blue-200 group-hover:text-white shrink-0" />
+                  <FiMail className="text-cyan-200 group-hover:text-white shrink-0" />
                   <span>info@vectalogix.com</span>
                 </a>
               </li>
@@ -94,7 +90,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Section */}
-        <div className="pt-8 border-t border-blue-500 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="pt-8 border-t border-white/20 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm">
             &copy; {new Date().getFullYear()} Vectalogix Software. All rights reserved.
           </p>

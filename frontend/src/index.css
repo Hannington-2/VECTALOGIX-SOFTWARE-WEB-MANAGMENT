@@ -1,4 +1,55 @@
 @import "tailwindcss";
+
+@theme {
+  --color-blue-50: #f4f7fb;
+  --color-blue-100: #e8f4fc;
+  --color-blue-200: #c6e9f9;
+  --color-blue-300: #8cdaf5;
+  --color-blue-400: #55c7f2;
+  --color-blue-500: #258fe9;
+  --color-blue-600: #1677e8;
+  --color-blue-700: #1263c1;
+  --color-blue-800: #104b91;
+  --color-blue-900: #101e35;
+  --color-blue-950: #0a1528;
+
+  --color-indigo-50: #f4f7fb;
+  --color-indigo-100: #e8f4fc;
+  --color-indigo-200: #c6e9f9;
+  --color-indigo-300: #8cdaf5;
+  --color-indigo-400: #55c7f2;
+  --color-indigo-500: #258fe9;
+  --color-indigo-600: #1677e8;
+  --color-indigo-700: #1263c1;
+  --color-indigo-800: #104b91;
+  --color-indigo-900: #101e35;
+  --color-indigo-950: #0a1528;
+
+  --color-cyan-50: #f4fbfe;
+  --color-cyan-100: #e3f7fc;
+  --color-cyan-200: #b9ecf9;
+  --color-cyan-300: #86d9f3;
+  --color-cyan-400: #55c7f2;
+  --color-cyan-500: #2eb3e8;
+  --color-cyan-600: #1599d1;
+  --color-cyan-700: #107aa9;
+  --color-cyan-800: #125b7a;
+  --color-cyan-900: #123b4d;
+  --color-cyan-950: #0c2835;
+
+  --color-slate-50: #f4f7fb;
+  --color-slate-100: #ecf1f7;
+  --color-slate-200: #d8e1eb;
+  --color-slate-300: #c4cfdb;
+  --color-slate-400: #8594a8;
+  --color-slate-500: #66768d;
+  --color-slate-600: #4b5b72;
+  --color-slate-700: #35465d;
+  --color-slate-800: #1c2b43;
+  --color-slate-900: #101e35;
+  --color-slate-950: #0a1528;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -11,22 +62,13 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  color: #172033;
-  background: #fff;
+  color: #101e35;
+  background: #f4f7fb;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.6;
 }
 
-button,
-a {
-  font: inherit;
-}
-
-a {
-  color: inherit;
-}
-
 ::selection {
   color: #fff;
-  background: #155eef;
+  background: #1677e8;
 }

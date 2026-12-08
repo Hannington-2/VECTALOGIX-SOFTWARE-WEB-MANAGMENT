@@ -74,7 +74,7 @@ const Contact = () => {
                       href="mailto:hello@vectalogix.com"
                       className="mt-1 block font-semibold hover:text-indigo-300 transition"
                     >
-                      hello@vectalogix.co.ke
+                      info@vectalogix.com
                     </a>
                   </div>
                 </div>
@@ -104,7 +104,7 @@ const Contact = () => {
                       Nairobi, Kenya
                       <br />
                       <span className="text-sm font-normal text-slate-400">
-                        (Remote & On-site available)
+                        (available)
                       </span>
                     </p>
                   </div>
