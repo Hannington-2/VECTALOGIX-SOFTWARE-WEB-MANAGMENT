@@ -86,7 +86,7 @@ const Nav = () => {
               to="/contact" 
               className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 hover:shadow-md transition-all duration-300 transform hover:-translate-y-0.5 whitespace-nowrap"
             >
-              Get Started
+              Book a Consultation
             </NavLink>
           </div>
 

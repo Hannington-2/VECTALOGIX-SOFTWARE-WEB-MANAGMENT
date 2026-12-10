@@ -95,11 +95,14 @@ const Footer = () => {
             &copy; {new Date().getFullYear()} Vectalogix Software. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm">
-            <Link to="/privacy" className="hover:text-white transition-colors underline underline-offset-4">
+            <Link to="/privacy-policy" className="hover:text-white transition-colors underline underline-offset-4">
               Privacy policy
             </Link>
-            <Link to="/terms" className="hover:text-white transition-colors underline underline-offset-4">
+            <Link to="/terms-of-service" className="hover:text-white transition-colors underline underline-offset-4">
               Terms of service
+            </Link>
+            <Link to="/refund-policy" className="hover:text-white transition-colors underline underline-offset-4">
+              Refund policy
             </Link>
           </div>
         </div>
