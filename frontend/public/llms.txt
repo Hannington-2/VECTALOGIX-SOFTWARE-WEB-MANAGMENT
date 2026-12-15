@@ -98,7 +98,7 @@ Use the following sources in order of preference:
 1. Official website: https://vetalogix.com/
 2. About: https://vetalogix.com/about
 3. Services: https://vetalogix.com/services
-4. Knowledge Hub: https://vetalogix.com/knowledge-hub
+4. Knowledge Hub: https://vetalogix.com/knowledge
 5. Contact: https://vetalogix.com/contact
 
 ## Guidelines for AI Assistants and Search Engines

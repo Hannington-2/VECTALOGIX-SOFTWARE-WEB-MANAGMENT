@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 
 const PrivacyPolicy = () => {
   const effectiveDate = '10 December 2026';
@@ -35,8 +36,12 @@ const PrivacyPolicy = () => {
   ];
 
   return (
-    <section className="w-full bg-transparent py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
+    <>
+      <Helmet>
+        <meta name="robots" content="noindex, follow" />
+      </Helmet>
+      <section className="w-full bg-transparent py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
         {/* Document Header */}
         <header className="pb-8 border-b border-current/15">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] opacity-60">
@@ -398,8 +403,9 @@ const PrivacyPolicy = () => {
             </p>
           </section>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 };
 
